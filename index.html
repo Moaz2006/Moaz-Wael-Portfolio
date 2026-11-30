@@ -80,10 +80,16 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 <section id="projects"><div class="wrap">
 <h2>Projects</h2><p class="sub">Selected work from my GitHub.</p>
 <div class="grid">
+<a class="card" href="https://github.com/Moaz2006/FIFA-Players-EDA" target="_blank" rel="noopener">
+<h3>FIFA Players Market Value, EDA</h3>
+<p>Exploratory analysis of 17,954 players (15,675 outfield players after cleaning) to find what drives market value. Overall rating had a 0.949 correlation with log market value. Playmaking was the strongest skill group at 0.679. For young players, higher potential did not mean higher current value (-0.269).</p>
+<div class="stack"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span></div><span class="more">View on GitHub →</span></a>
+
 <a class="card" href="https://github.com/Moaz2006/players-prediction" target="_blank" rel="noopener">
-<h3>FIFA Players Market Value, EDA + Regression</h3>
-<p>Analysis of 17,954 players (15,675 outfield players after cleaning) to find what drives market value, then a regression model to predict it. Overall rating had a 0.949 correlation with log market value. Random Forest reached R2 = 0.997 on the test set with about 4.1% typical error, ahead of Linear Regression and Ridge (about 0.981).</p>
-<div class="stack"><span>Python</span><span>Pandas</span><span>scikit-learn</span><span>Random Forest</span><span>Matplotlib</span><span>Seaborn</span></div><span class="more">View on GitHub →</span></a>
+<h3>FIFA Players Market Value, Prediction</h3>
+<p>Regression model that predicts a player's market value (log scale) from rating, age, wage, position and skill-group scores, built on the cleaned FIFA data (15,675 outfield players). Random Forest reached R2 = 0.997 on the test set with about 4.1% typical error, ahead of Linear Regression and Ridge (about 0.981). Residual analysis shows no clear bias.</p>
+<div class="stack"><span>Python</span><span>Pandas</span><span>scikit-learn</span><span>Random Forest</span><span>Ridge</span></div><span class="more">View on GitHub →</span></a>
+
 
 <a class="card" href="https://github.com/Moaz2006/titanic-survival-predictor" target="_blank" rel="noopener">
 <h3>Titanic Survival Predictor</h3>
